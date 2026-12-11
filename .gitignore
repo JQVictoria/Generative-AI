@@ -2,3 +2,14 @@
 Phase 3 - Gen AI Libraries/**/__pycache__/
 Phase 3 - Gen AI Libraries/**/storage/
 Phase 3 - Gen AI Libraries/**/outputs/
+
+.env
+**/.env
+venv/
+**/venv/
+.venv/
+__pycache__/
+.pytest_cache/
+.crewai_cache/
+chroma_db/
+*.sqlite3
